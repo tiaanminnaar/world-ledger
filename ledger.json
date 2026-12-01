@@ -1,10 +1,10 @@
 {
-  "sealed_at": "2026-11-30T14:48:59Z",
+  "sealed_at": "2026-12-01T22:09:47Z",
   "schema_version": 1,
   "composites": {
     "trust": {
-      "value": 33.4,
-      "delta": 0.0,
+      "value": 33.3,
+      "delta": -0.1,
       "components": [
         {
           "id": "dollar_share",
@@ -30,24 +30,24 @@
         {
           "id": "gpr_12m",
           "weight": 0.1,
-          "norm": 0.7233,
-          "contribution": 7.23,
-          "delta_contrib": 0.0
+          "norm": 0.7189,
+          "contribution": 7.19,
+          "delta_contrib": -0.04
         }
       ]
     },
     "tension": {
-      "value": 29.2,
+      "value": 25.5,
       "state": "Strain",
-      "delta": 0.0,
+      "delta": -3.7,
       "note": "weights: 0.55 GPR + 0.25 GDELT + 0.20 cross-bloc penalty",
       "components": [
         {
           "id": "gpr_monthly",
           "weight": 0.55,
-          "norm": 0.2256,
-          "contribution": 12.41,
-          "delta_contrib": 0.0
+          "norm": 0.1583,
+          "contribution": 8.7,
+          "delta_contrib": -3.71
         },
         {
           "id": "gdelt",
@@ -68,19 +68,19 @@
   },
   "metrics": {
     "gpr_index": {
-      "value": 150.52,
-      "as_of": "2026-10",
+      "value": 119.04,
+      "as_of": "2026-11",
       "source": "Caldara & Iacoviello GPR",
       "stale": false
     },
     "gpr_index_12m_avg": {
-      "value": 174.43,
-      "as_of": "2026-10",
+      "value": 176.48,
+      "as_of": "2026-11",
       "source": "Caldara & Iacoviello GPR"
     },
     "gold_price_usd_oz": {
-      "value": 3641.0,
-      "as_of": "2026-11-30",
+      "value": 3631.3,
+      "as_of": "2026-12-01",
       "source": "Yahoo Finance COMEX GC=F",
       "stale": false
     },
@@ -91,13 +91,13 @@
       "stale": false
     },
     "gold_vs_treasuries_usd_bn": {
-      "gold": 4214.2,
+      "gold": 4203.0,
       "treasuries": 7402.5,
       "as_of": "2023-01",
       "note": "gold = editorial 36000t x live price"
     },
     "dollar_share_gold_incl": {
-      "value": 0.4299,
+      "value": 0.4302,
       "as_of": "2026-Q2",
       "source": "IMF COFER (allocated dollar share + total) + editorial gold tonnage x live price",
       "stale": false
@@ -180,9 +180,9 @@
   ],
   "observer": {
     "usdzar": {
-      "rate": 17.3359,
+      "rate": 17.3409,
       "vol_30d": 0.0074,
-      "as_of": "2026-11-27",
+      "as_of": "2026-12-01",
       "source": "frankfurter.app (ECB reference rates)",
       "stale": false
     },
@@ -197,7 +197,7 @@
     },
     "sarb": {
       "repo": 0.0725,
-      "repo_as_of": "2026-11-30",
+      "repo_as_of": "2026-12-01",
       "source": "SARB WebIndicators (CurrentMarketRates)",
       "stale": false,
       "reserves_usd_bn": 63.1,
@@ -221,6 +221,61 @@
     ]
   },
   "supply_lines": {
+    "chokepoints": [
+      {
+        "id": "panama",
+        "name": "Panama Canal",
+        "lat": 9.08,
+        "lon": -79.68,
+        "as_of": "2026-11-29",
+        "transits_7d": 27,
+        "vs_baseline": 0.843,
+        "trend_30d": -0.045
+      },
+      {
+        "id": "suez",
+        "name": "Suez Canal",
+        "lat": 30.5,
+        "lon": 32.35,
+        "as_of": "2026-11-29",
+        "transits_7d": 42.1,
+        "vs_baseline": 0.802,
+        "trend_30d": -0.011
+      },
+      {
+        "id": "bab_el_mandeb",
+        "name": "Bab el-Mandeb Strait",
+        "lat": 12.6,
+        "lon": 43.4,
+        "as_of": "2026-11-29",
+        "transits_7d": 25.4,
+        "vs_baseline": 0.475,
+        "trend_30d": -0.012
+      },
+      {
+        "id": "hormuz",
+        "name": "Strait of Hormuz",
+        "lat": 26.6,
+        "lon": 56.25,
+        "as_of": "2026-11-29",
+        "transits_7d": 1.7,
+        "vs_baseline": 0.025,
+        "trend_30d": -0.542
+      },
+      {
+        "id": "malacca",
+        "name": "Malacca Strait",
+        "lat": 2.5,
+        "lon": 101.4,
+        "as_of": "2026-11-29",
+        "transits_7d": 214.3,
+        "vs_baseline": 1.259,
+        "trend_30d": 0.025
+      }
+    ],
+    "as_of": "2026-12-01",
+    "source": "IMF PortWatch (daily chokepoint transits, ArcGIS feature service)",
+    "stale": false,
     "freight_wci_usd": {
       "value": 3120,
       "as_of": "2026-07-20",
