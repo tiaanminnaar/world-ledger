@@ -1,10 +1,10 @@
 {
-  "sealed_at": "2026-12-01T22:09:47Z",
+  "sealed_at": "2026-12-03T03:23:02Z",
   "schema_version": 1,
   "composites": {
     "trust": {
       "value": 33.3,
-      "delta": -0.1,
+      "delta": 0.0,
       "components": [
         {
           "id": "dollar_share",
@@ -32,14 +32,14 @@
           "weight": 0.1,
           "norm": 0.7189,
           "contribution": 7.19,
-          "delta_contrib": -0.04
+          "delta_contrib": 0.0
         }
       ]
     },
     "tension": {
       "value": 25.5,
       "state": "Strain",
-      "delta": -3.7,
+      "delta": 0.0,
       "note": "weights: 0.55 GPR + 0.25 GDELT + 0.20 cross-bloc penalty",
       "components": [
         {
@@ -47,7 +47,7 @@
           "weight": 0.55,
           "norm": 0.1583,
           "contribution": 8.7,
-          "delta_contrib": -3.71
+          "delta_contrib": 0.0
         },
         {
           "id": "gdelt",
@@ -79,8 +79,8 @@
       "source": "Caldara & Iacoviello GPR"
     },
     "gold_price_usd_oz": {
-      "value": 3631.3,
-      "as_of": "2026-12-01",
+      "value": 3692.6,
+      "as_of": "2026-12-03",
       "source": "Yahoo Finance COMEX GC=F",
       "stale": false
     },
@@ -91,13 +91,13 @@
       "stale": false
     },
     "gold_vs_treasuries_usd_bn": {
-      "gold": 4203.0,
+      "gold": 4273.9,
       "treasuries": 7402.5,
       "as_of": "2023-01",
       "note": "gold = editorial 36000t x live price"
     },
     "dollar_share_gold_incl": {
-      "value": 0.4302,
+      "value": 0.4285,
       "as_of": "2026-Q2",
       "source": "IMF COFER (allocated dollar share + total) + editorial gold tonnage x live price",
       "stale": false
@@ -180,9 +180,9 @@
   ],
   "observer": {
     "usdzar": {
-      "rate": 17.3409,
-      "vol_30d": 0.0074,
-      "as_of": "2026-12-01",
+      "rate": 17.4124,
+      "vol_30d": 0.0076,
+      "as_of": "2026-12-02",
       "source": "frankfurter.app (ECB reference rates)",
       "stale": false
     },
@@ -197,7 +197,7 @@
     },
     "sarb": {
       "repo": 0.0725,
-      "repo_as_of": "2026-12-01",
+      "repo_as_of": "2026-12-02",
       "source": "SARB WebIndicators (CurrentMarketRates)",
       "stale": false,
       "reserves_usd_bn": 63.1,
@@ -273,7 +273,7 @@
         "trend_30d": 0.025
       }
     ],
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-03",
     "source": "IMF PortWatch (daily chokepoint transits, ArcGIS feature service)",
     "stale": false,
     "freight_wci_usd": {
