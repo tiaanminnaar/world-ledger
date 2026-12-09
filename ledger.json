@@ -1,5 +1,5 @@
 {
-  "sealed_at": "2026-12-08T15:07:01Z",
+  "sealed_at": "2026-12-09T17:34:24Z",
   "schema_version": 1,
   "composites": {
     "trust": {
@@ -39,7 +39,7 @@
     "tension": {
       "value": 25.9,
       "state": "Strain",
-      "delta": 0.1,
+      "delta": 0.0,
       "note": "weights: 0.55 GPR + 0.25 GDELT + 0.20 cross-bloc penalty",
       "components": [
         {
@@ -54,7 +54,7 @@
           "weight": 0.25,
           "norm": 0.5172,
           "contribution": 12.93,
-          "delta_contrib": 0.1
+          "delta_contrib": 0.0
         },
         {
           "id": "cross_bloc_penalty",
@@ -82,7 +82,7 @@
       "value": 3811.4,
       "as_of": "2026-12-08",
       "source": "Yahoo Finance COMEX GC=F",
-      "stale": false
+      "stale": true
     },
     "tic_foreign_holdings_usd_bn": {
       "value": 7402.5,
@@ -130,7 +130,7 @@
       "value": -2.138,
       "as_of": "2026-12-06",
       "source": "GDELT DOC 2.0 (30d avg tone, query: (sanctions OR tariff OR \"trade war\" OR geopolitical OR conflict))",
-      "stale": false
+      "stale": true
     }
   },
   "blocs": {
@@ -180,9 +180,9 @@
   ],
   "observer": {
     "usdzar": {
-      "rate": 17.4229,
-      "vol_30d": 0.0077,
-      "as_of": "2026-12-08",
+      "rate": 17.3988,
+      "vol_30d": 0.0073,
+      "as_of": "2026-12-09",
       "source": "frankfurter.app (ECB reference rates)",
       "stale": false
     },
@@ -197,7 +197,7 @@
     },
     "sarb": {
       "repo": 0.0725,
-      "repo_as_of": "2026-12-08",
+      "repo_as_of": "2026-12-09",
       "source": "SARB WebIndicators (CurrentMarketRates)",
       "stale": false,
       "reserves_usd_bn": 63.1,
@@ -273,7 +273,7 @@
         "trend_30d": -0.024
       }
     ],
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "source": "IMF PortWatch (daily chokepoint transits, ArcGIS feature service)",
     "stale": false,
     "freight_wci_usd": {
