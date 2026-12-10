@@ -1,5 +1,5 @@
 {
-  "sealed_at": "2026-12-09T17:34:24Z",
+  "sealed_at": "2026-12-10T19:09:14Z",
   "schema_version": 1,
   "composites": {
     "trust": {
@@ -79,10 +79,10 @@
       "source": "Caldara & Iacoviello GPR"
     },
     "gold_price_usd_oz": {
-      "value": 3811.4,
-      "as_of": "2026-12-08",
+      "value": 3739.0,
+      "as_of": "2026-12-10",
       "source": "Yahoo Finance COMEX GC=F",
-      "stale": true
+      "stale": false
     },
     "tic_foreign_holdings_usd_bn": {
       "value": 7402.5,
@@ -91,13 +91,13 @@
       "stale": false
     },
     "gold_vs_treasuries_usd_bn": {
-      "gold": 4411.4,
+      "gold": 4327.6,
       "treasuries": 7402.5,
       "as_of": "2023-01",
       "note": "gold = editorial 36000t x live price"
     },
     "dollar_share_gold_incl": {
-      "value": 0.4251,
+      "value": 0.4271,
       "as_of": "2026-Q2",
       "source": "IMF COFER (allocated dollar share + total) + editorial gold tonnage x live price",
       "stale": false
@@ -180,9 +180,9 @@
   ],
   "observer": {
     "usdzar": {
-      "rate": 17.3988,
-      "vol_30d": 0.0073,
-      "as_of": "2026-12-09",
+      "rate": 17.4205,
+      "vol_30d": 0.0072,
+      "as_of": "2026-12-10",
       "source": "frankfurter.app (ECB reference rates)",
       "stale": false
     },
@@ -197,7 +197,7 @@
     },
     "sarb": {
       "repo": 0.0725,
-      "repo_as_of": "2026-12-09",
+      "repo_as_of": "2026-12-10",
       "source": "SARB WebIndicators (CurrentMarketRates)",
       "stale": false,
       "reserves_usd_bn": 63.1,
@@ -273,7 +273,7 @@
         "trend_30d": -0.024
       }
     ],
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "source": "IMF PortWatch (daily chokepoint transits, ArcGIS feature service)",
     "stale": false,
     "freight_wci_usd": {
