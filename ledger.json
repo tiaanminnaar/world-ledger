@@ -1,5 +1,5 @@
 {
-  "sealed_at": "2026-12-18T10:15:36Z",
+  "sealed_at": "2026-12-19T09:49:37Z",
   "schema_version": 1,
   "composites": {
     "trust": {
@@ -79,7 +79,7 @@
       "source": "Caldara & Iacoviello GPR"
     },
     "gold_price_usd_oz": {
-      "value": 3667.4,
+      "value": 3677.9,
       "as_of": "2026-12-18",
       "source": "Yahoo Finance COMEX GC=F",
       "stale": false
@@ -91,14 +91,14 @@
       "stale": false
     },
     "gold_vs_treasuries_usd_bn": {
-      "gold": 4244.7,
+      "gold": 4256.9,
       "treasuries": 7402.5,
       "as_of": "2023-01",
       "note": "gold = editorial 36000t x live price"
     },
     "dollar_share_gold_incl": {
-      "value": 0.4292,
-      "as_of": "2026-Q2",
+      "value": 0.4249,
+      "as_of": "2026-Q3",
       "source": "IMF COFER (allocated dollar share + total) + editorial gold tonnage x live price",
       "stale": false
     },
@@ -115,14 +115,14 @@
       "editorial": true
     },
     "cofer_usd_share_of_allocated": {
-      "value": 0.567,
-      "as_of": "2026-Q2",
+      "value": 0.5633,
+      "as_of": "2026-Q3",
       "source": "IMF COFER (allocated reserves, USD share)",
       "stale": false
     },
     "cofer_allocated_total_usd_bn": {
-      "value": 13216.8,
-      "as_of": "2026-Q2",
+      "value": 13063.4,
+      "as_of": "2026-Q3",
       "source": "IMF COFER (allocated reserves, all currencies, nominal USD)",
       "stale": false
     },
@@ -180,9 +180,9 @@
   ],
   "observer": {
     "usdzar": {
-      "rate": 17.6791,
-      "vol_30d": 0.0063,
-      "as_of": "2026-12-17",
+      "rate": 17.7201,
+      "vol_30d": 0.0061,
+      "as_of": "2026-12-18",
       "source": "frankfurter.app (ECB reference rates)",
       "stale": false
     },
@@ -273,7 +273,7 @@
         "trend_30d": 0.009
       }
     ],
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-19",
     "source": "IMF PortWatch (daily chokepoint transits, ArcGIS feature service)",
     "stale": false,
     "freight_wci_usd": {
