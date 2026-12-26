@@ -1,5 +1,5 @@
 {
-  "sealed_at": "2026-12-25T11:17:36Z",
+  "sealed_at": "2026-12-26T10:46:49Z",
   "schema_version": 1,
   "composites": {
     "trust": {
@@ -39,7 +39,7 @@
     "tension": {
       "value": 25.4,
       "state": "Strain",
-      "delta": -0.1,
+      "delta": 0.0,
       "note": "weights: 0.55 GPR + 0.25 GDELT + 0.20 cross-bloc penalty",
       "components": [
         {
@@ -54,7 +54,7 @@
           "weight": 0.25,
           "norm": 0.4976,
           "contribution": 12.44,
-          "delta_contrib": -0.08
+          "delta_contrib": 0.0
         },
         {
           "id": "cross_bloc_penalty",
@@ -130,7 +130,7 @@
       "value": -1.981,
       "as_of": "2026-12-25",
       "source": "GDELT DOC 2.0 (30d avg tone, query: (sanctions OR tariff OR \"trade war\" OR geopolitical OR conflict))",
-      "stale": false
+      "stale": true
     }
   },
   "blocs": {
@@ -193,7 +193,7 @@
       "other": 0.2293,
       "as_of": "2025",
       "source": "UN Comtrade (South Africa exports by partner, annual)",
-      "stale": false
+      "stale": true
     },
     "sarb": {
       "repo": 0.0725,
@@ -273,7 +273,7 @@
         "trend_30d": -0.049
       }
     ],
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "source": "IMF PortWatch (daily chokepoint transits, ArcGIS feature service)",
     "stale": false,
     "freight_wci_usd": {
