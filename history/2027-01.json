@@ -1,5 +1,5 @@
 {
-  "sealed_at": "2027-01-01T12:04:41Z",
+  "sealed_at": "2027-01-02T11:02:41Z",
   "schema_version": 1,
   "composites": {
     "trust": {
@@ -273,7 +273,7 @@
         "trend_30d": -0.031
       }
     ],
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "source": "IMF PortWatch (daily chokepoint transits, ArcGIS feature service)",
     "stale": false,
     "freight_wci_usd": {
